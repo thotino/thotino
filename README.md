@@ -23,8 +23,9 @@ I'm Thotino. Here are few informations about me:
 
 | Project                | Description                                         | Stack                                                   |
 | ---------------------- | --------------------------------------------------- | ------------------------------------------------------ |
-| 💶 [Currency conversion app](https://github.com/thotino/currency-conversion-app) | Currency conversion application with quote generation, conversion order creation, submission and follow-up. | Node.js, Typescript, NestJS, Vitest, Docker |
+| 💶 [Currency conversion app](https://github.com/thotino/currency-conversion-app) | Currency conversion application with quote generation, conversion order creation, submission and follow-up. | Node.js, Typescript, NestJS, Vitest, Docker, PostgreSQL |
 | 🔌 [Node resilient client](https://github.com/thotino/node-resilient-client)  | A library that provides a client that implements the resilience patterns such as `Retry`, `Bulkhead`, `Timeout`, `CircuitBreaker` and `RateLimit`. | Node.js, Typescript, Vitest  |
+| 🐉 [Pokemon node app](https://github.com/thotino/pokemon-node-app) | A web app to discover, display pokemons and make them fight using an AI agent | Node.js, Typescript, Express.js, React.js, Vitest, Docker, Elasticsearch |
 
 </div>
 
