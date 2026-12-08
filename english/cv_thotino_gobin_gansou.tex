@@ -1,11 +1,11 @@
-\documentclass[11.5pt,a4paper,sans]{moderncv}
+\documentclass[11pt,a4paper,sans]{moderncv}
 % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
 
+\moderncvcolor{blue}
+% color options 'black', 'blue' (default), 'burgundy', 'green', 'grey', 'orange', 'purple' and 'red'
 % moderncv themes
 \moderncvstyle{casual}
 % style options are 'casual' (default), 'classic', 'banking', 'oldstyle' and 'fancy'
-\moderncvcolor{blue}
-% color options 'black', 'blue' (default), 'burgundy', 'green', 'grey', 'orange', 'purple' and 'red'
 %\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
 \nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
 
@@ -15,7 +15,7 @@
 %\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
 
 % adjust the page margins
-\usepackage[scale=0.75]{geometry}
+\usepackage[scale=0.8]{geometry}
 %\usepackage{url}
 \setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
 % \setlength{\makecvtitlenamewidth}{10cm}           % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
@@ -24,21 +24,21 @@
 \name{Thotino}{GOBIN-GANSOU}
 \firstname{Thotino}
 \lastname{GOBIN-GANSOU}
-\title{Senior software engineer - 10 years of experience}
+\title{Senior software engineer | Node.js / TypeScript | 10 years of experience}
 % optional, remove / comment the line if not wanted
 \address{3, avenue de l'Europe}{28630, LE
 	COUDRAY}{FRANCE}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
-\phone[mobile]{+ 33 (0) 658612417}
+\phone[mobile]{+ 33 6 58 61 24 17}
 % optional, remove / comment the line if not wanted; the optional "type" of the phone can be "mobile" (default), "fixed" or "fax"
 \email{gthomario@yahoo.com}
 % optional, remove / comment the line if not wanted
 %\homepage{www.johndoe.com}                         % optional, remove / comment the line if not wanted
-\social[linkedin]{https://www.linkedin.com/in/thotinothomario/}
+\social[linkedin]{thotinothomario}
 % optional, remove / comment the line if not wanted
 %\social[twitter]{jdoe}                             % optional, remove / comment the line if not wanted
-\social[github]{https://github.com/thotino}
+\social[github]{thotino}
 % optional, remove / comment the line if not wanted
-\extrainfo{35 years old -- Category B driving licence}
+% \extrainfo{35 years old -- Category B driving licence}
 % optional, remove / comment the line if not wanted
 %\photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
 %\quote{Some quote}                                 % optional, remove / comment the line if not wanted
@@ -60,32 +60,36 @@
 %-----       resume       ---------------------------------------------------------
 \makecvtitle
 \vspace*{-2.5\baselineskip}
-\section{Professional experience}
+\section{Professional Experience}
 \cventry{2023--2026}{Senior Node.js backend developer}{\textsc{Sensefuel}}{Villeneuve d'Ascq}{}{
 	Developed product discovery and recommendation tools for major e-commerce players
 	\begin{itemize}
-		\item Engineered the product-catalog ingestion pipeline (handling +8m product refs)
-		\item Designed and built core product discovery and recommendation services (+3m reqs/day)
-		\item Led technical workshops and fostered knowledge sharing across engineering teams
+		\item Re-architected the product-catalog ingestion pipeline (handling 8M+ SKUs)
+		\item Designed and built core product discovery and recommendation services (3M+ requests/day)
+		\item Drove technical initiatives across engineering teams
 		\begin{itemize}
-			\item Best practices about clean code (testing, logging, documentation)
-			\item Reduced by 80\% the global log volume of the application services in production
+			\item Established clean-code standards (unit \& end-to-end testing, structured logging, documentation)
+			\item Cut production log volume by 80\% by reworking the service logging process
 		\end{itemize}
 	\end{itemize}
 }
 
 \cventry{2020--2023}{Node.js backend developer}{\textsc{Invaders Corp.}}{Paris}{}{
+	Photo printing mobile apps \textit{LALALAB} and \textit{MYPHOTOWEB}
 	\begin{itemize}
-		\item Designed and built robust backend features for the \textit{LALALAB} and \textit{MYPHOTOWEB} mobile apps
-		\item Migrated the legacy monolithic stack into a highly scalable microservices architecture
+		% \item Designed, built and deployed robust backend features for the \textit{LALALAB} and \textit{MYPHOTOWEB} mobile apps
+		\item Designed, built, deployed and operated new services end to end, with monitoring and observability
+		\item Migrated the legacy monolithic stack to a highly scalable microservices architecture
+		\item Re-architected the user rewards and credit-balance system: service boundaries, data modeling, storage design 
 	\end{itemize}
 }
 
 \cventry{2016--2020}{Node.js backend developer}{\textsc{Cybeletech}}{Montrouge}{}{
-	Development of software projects and RESTful web APIs for the agricultural sector
+	Agritech start-up building data-driven tools for the agricultural sector
+	% Development of software projects and RESTful web APIs for the agricultural sector
 	\begin{itemize}
 		\item Developed web services to collect and aggregate data from different sources
-		\item Presented tools and innovation of the company at different tech events
+		\item Presented tools and innovation of the company at different tech events (incl. VivaTech)
 	\end{itemize}
 }
 
@@ -96,14 +100,14 @@
 	Etienne-du-Rouvray}{}{General Engineering Degree, specializing in Mechatronics \& Electrical Engineering}
 
 \section{Languages}
-\cvitemwithcomment{\underline{English}}{}{Professional working proficiency}
-\cvitemwithcomment{\underline{French}}{}{Native speaker}
+\cvitemwithcomment{\underline{English}}{}{Professional (C1)}
+\cvitemwithcomment{\underline{French}}{}{Native}
 
-\section{Technical skills}
-\cvitem{\underline{Dev. \& Frameworks}}{JS/TS, Node.js, Fastify, Express.js, Nest.js, Python}
+\section{Technical Skills}
+\cvitem{\underline{Dev. \& Frameworks}}{JS/TS, Node.js, Fastify, Express.js, NestJS, Moleculer, Python}
 \cvitem{\underline{Databases \& ORMs}}{SQL, Redis, Couchbase, Elasticsearch, MongoDB, Sequelize, Mongoose}
-\cvitem{\underline{Cloud \& DevOps}}{GCP, AWS, Cloud Run, Kubernetes Autopilot}
-\cvitem{\underline{IDEs \& Tools}}{Cursor, Vitest, }
+\cvitem{\underline{Cloud \& DevOps}}{GCP (Cloud Run, GKE Autopilot), AWS}
+\cvitem{\underline{IDEs \& Tools}}{Claude Code, Cursor, Vitest}
 
 % \cvitem{}
 % \cvdoubleitem{\underline{IDEs}}{Cursor, VSCode, DBeaver}{\underline{Frameworks}}{Fastify, Express, Moleculer}
@@ -112,7 +116,7 @@
 % \cvdoubleitem{\underline{BDDs}}{Couchbase, Elasticsearch, SQL, Redis}{\underline{ORMs}}{Sequelize}
 \section{Interests \& Miscellaneous}
 \cvlistitem{Sports: regular practice of swimming and martial arts}
-\cvlistitem{Interests: Culture and travel}
+\cvlistitem{Interests: culture and travel}
 
 %\clearpage\end{CJK*}                              % if you are typesetting your resume in Chinese using CJK; the \clearpage is required for fancyhdr to work correctly with CJK, though it kills the page numbering by making \lastpage undefined
 \end{document}
